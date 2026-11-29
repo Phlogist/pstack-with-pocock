@@ -4,6 +4,8 @@ In this page you install the plugin, pick which models pstack uses, and run your
 
 ## Install the plugin
 
+Install this fork with `npx skills add Phlogist/pstack-with-pocock`. The plugin commands below install upstream pstack.
+
 In a Cursor chat, run:
 
 ```text
